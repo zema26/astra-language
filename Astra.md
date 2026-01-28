@@ -324,8 +324,8 @@ This example demonstrates flexibility and interconnection of module using mentio
 
 <intermodular>
 
-   <link> in2out.Astra </link>  //using standard input and output
-   <link> module2.Astra </link>  //connecting to another module
+   <link> in2out.ast </link>  //using standard input and output
+   <link> module2.ast </link>  //connecting to another module
 
     <fun> int Euclid(int a, int b) </fun>  //function that can be used by another modules
 
@@ -345,7 +345,7 @@ This example demonstrates flexibility and interconnection of module using mentio
 
 ```
 
-In the beginning intermodular gives module access to standard I/O and then access to functions of another module. Also declaration of function that can be used by another module. Notice that source code extension of Astra modules is `.Astra`
+In the beginning intermodular gives module access to standard I/O and then access to functions of another module. Also declaration of function that can be used by another module. Notice that source code extension of Astra modules is `.ast`
 
 
 -----
